@@ -1,0 +1,13 @@
+{
+  "name": "bioladen-haendler-extractor",
+  "version": "3.6.0",
+  "description": "Single-navigation; robust form submission per ZIP; iframe-aware scraping; DETAILS modal + card fallback.",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "apify": "^3.4.5",
+    "playwright": "^1.47.2"
+  }
+}

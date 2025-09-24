@@ -1,0 +1,8 @@
+{
+  "actorSpecification": 1,
+  "name": "bioladen-haendler-extractor",
+  "title": "Weiling/bioladen* Extractor (single navigation, form per ZIP)",
+  "version": "3.6.0",
+  "description": "Navigiert EINMAL zur Suche, f\u00fcllt f\u00fcr jede PLZ das Formular aus, wartet auf Ergebnisse im passenden Frame und parst Details.",
+  "dockerfile": "./Dockerfile"
+}
